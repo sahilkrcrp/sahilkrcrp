@@ -20,7 +20,7 @@ I am a dedicated IT professional currently specializing in Cybersecurity through
 ---
 
 ### 💼 Work History (IT Operations)
-- **Associate IT Engineer** | Apnemy Technologies (Current)
+- **L1 Support Engineer** | Quantum IT
 - **Facility Management Engineer** | Easter Services
 - **Support Executive** | Cyber Junction
 
